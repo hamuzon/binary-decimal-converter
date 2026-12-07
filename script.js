@@ -6,7 +6,6 @@ const applyTheme = (mode) => {
     document.documentElement.className = target;
 };
 
-// 即時実行による初期テーマ適用（ちらつき防止）
 (() => {
     const saved = localStorage.getItem('tool_theme') || 'system';
     applyTheme(saved);
